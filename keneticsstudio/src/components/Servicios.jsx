@@ -25,7 +25,7 @@ const Servicios = () => {
             <p className="text-white text-lg font-medium mt-4 text-left">Desarrollo Web Personalizado</p>
             <p className="text-gray-400 text-left mt-2 text-sm">Sitios Web Únicos y Optimizados</p>
             <div className="flex flex-row items-center mt-6"><img src={check} alt="" className="h-4 w-4" /><p className="text-white ml-2">Diseño Responsivo</p></div>
-            <div className="flex flex-row items-center mt-2"><img src={check} alt="" className="h-4 w-4" /><p className="text-white ml-2">E-commerce</p></div>
+            <div className="flex flex-row items-center mt-2"><img src={check} alt="" className="h-4 w-4" /><p className="text-white ml-2">E-Commerce</p></div>
             <div className="flex flex-row items-center mt-2"><img src={check} alt="" className="h-4 w-4" /><p className="text-white ml-2">Mantenimiento web</p></div>
             <div className="flex flex-row items-center mt-2"><img src={check} alt="" className="h-4 w-4" /><p className="text-white ml-2">Optimización SEO</p></div>
           </div>
